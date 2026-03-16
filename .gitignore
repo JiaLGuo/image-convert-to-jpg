@@ -1,0 +1,15 @@
+# 虛擬環境
+.venv/
+venv/
+env/
+
+# 打包輸出
+dist/
+build/
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
